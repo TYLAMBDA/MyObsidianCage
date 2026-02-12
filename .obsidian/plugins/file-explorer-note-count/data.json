@@ -1,0 +1,9 @@
+{
+  "showAllNumbers": true,
+  "filterList": [
+    "md",
+    "canvas"
+  ],
+  "blacklist": false,
+  "filterFolderNote": true
+}

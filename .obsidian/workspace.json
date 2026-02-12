@@ -1,0 +1,257 @@
+{
+  "main": {
+    "id": "ee4346b7d119fdbf",
+    "type": "split",
+    "children": [
+      {
+        "id": "a0fe83308d433f59",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3dc1759e995d250c",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ],
+        "stacked": true
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b1f5e261c6f290a5",
+    "type": "split",
+    "children": [
+      {
+        "id": "db5ad33f892e5b52",
+        "type": "tabs",
+        "dimension": 21.601941747572813,
+        "children": [
+          {
+            "id": "143a05b5afbb03b5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      },
+      {
+        "id": "69e15e71a46cce1b",
+        "type": "tabs",
+        "dimension": 78.39805825242719,
+        "children": [
+          {
+            "id": "3e1d49d11d16655b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "268be41f9073a9bf",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 311.5
+  },
+  "right": {
+    "id": "0ce855302a2a9dfe",
+    "type": "split",
+    "children": [
+      {
+        "id": "cfcc1b02755eaf2e",
+        "type": "tabs",
+        "dimension": 34.87773487773488,
+        "children": [
+          {
+            "id": "6e0b820f7a8e9f5c",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Videoview/重构被异化的学习/概念世界/模型.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties for 模型"
+            }
+          },
+          {
+            "id": "fa4ea78516bcc036",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "dc5d46e0f8893f29",
+        "type": "tabs",
+        "dimension": 65.12226512226512,
+        "children": [
+          {
+            "id": "24582b7aaba93fbe",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "19c8b695a4cdb007",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c4a43f71f892db86",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Videoview/重构被异化的学习/概念世界/模型.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 模型"
+            }
+          },
+          {
+            "id": "b4a685ecccef8573",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "templater-obsidian:Templater": false,
+      "hide-folders:Show hidden folders": false
+    }
+  },
+  "active": "3dc1759e995d250c",
+  "lastOpenFiles": [
+    "Untitled.md",
+    "Journal/2026-02-12.md",
+    "Palimpsest",
+    "Journal",
+    "Setting/template/darkMode.excalidraw.md",
+    "BookReader/批判性思维套装/Learn More Study Less/Untitled.md",
+    "BookReader/不被工作绑住的防弹理财计划/Part1自测表.md",
+    "TV series/เด็กใหม่/第一集.md",
+    "Introspection/Untitled",
+    "Introspection/我们是否应该纠正他人错误.md",
+    "Introspection/在面临重大选择时，个体比集体更加重要.md",
+    "Introspection/如何面对灾难的未来.md",
+    "Introspection/书生.md",
+    "Introspection/我的罪.md",
+    "Introspection/图片附件/如何面对灾难的未来-2026-02-07-gjvmdj.jpg",
+    "Videoview/重构被异化的学习/概念世界/概念世界.md",
+    "Videoview/重构被异化的学习/概念世界/模型.md",
+    "Videoview/重构被异化的学习/概念世界/我们认知的理性其实是感性.md",
+    "Videoview/AI时代编程基础/Error.md",
+    "Videoview/AI时代编程基础/Creat.md",
+    "Introspection/图片附件/如何面对灾难的未来-2026-02-07-h555wo.png",
+    "Introspection/图片附件",
+    "TV series/เด็กใหม่",
+    "TV series",
+    "Videoview/AI时代编程基础",
+    "Journal/从安卓苹果论看去.md",
+    "MaskToDo/三专生存指南.md",
+    "Journal/短记：查古文有感.md",
+    "MaskToDo/自由生长：身体重塑导航手册.md",
+    "MaskToDo/“15周”计划.md",
+    "TodoList/TODO.md",
+    "Videoview/重构被异化的学习/Untitled.md",
+    "Videoview/重构被异化的学习/学习策略",
+    "Videoview/重构被异化的学习/记忆学习",
+    "Videoview/重构被异化的学习/语言世界",
+    "未命名.md",
+    "纳瓦尔的个人原则.md",
+    "图片附件/实践心得-2025-08-15-wc7yv4.jpg",
+    "extras_额外附件/02_excalidraw/Downloaded/Set Dimensions.svg",
+    "sources_参考内容/01_库配置信息/了解白板.canvas",
+    "sources_参考内容/01_库配置信息/未命名.canvas",
+    "sources_参考内容/01_库配置信息/图片附件/Pasted image 20250224132201.png",
+    "sources_参考内容/01_库配置信息/图片附件/7e37d35a-754b-41fd-9255-d26330510b09.jpg",
+    "sources_参考内容/01_库配置信息/图片附件/icon - 群聊答疑.svg",
+    "sources_参考内容/01_库配置信息/图片附件/icon - 文件整理.svg",
+    "sources_参考内容/01_库配置信息/图片附件/icon - 整理.svg",
+    "sources_参考内容/01_库配置信息/图片附件/icon - 书2.svg",
+    "spaces_空间/未命名.canvas"
+  ]
+}

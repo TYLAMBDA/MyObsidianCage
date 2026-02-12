@@ -1,0 +1,41 @@
+
+/* 标签栏文件右键菜单 */
+
+/* .menu-item[data-stylizer-title="上下分屏"]{ display: none;} */
+.menu-item[data-stylizer-title="将当前文件合并到……"]{    display: none;}
+/* .menu-item[data-stylizer-title="增加笔记属性"]{    display: none;} */
+.menu-item[data-stylizer-title="查找……"]{    display: none;}
+.menu-item[data-stylizer-title="替换……"]{    display: none;}
+.menu-item[data-stylizer-title="使用默认应用打开"]{    display: none;}
+.menu-item[data-stylizer-title="关联标签页......"]{    display: none;}
+.menu-item[data-stylizer-title="在标签页中显示反向链接"]{    display: none;}
+.menu-item[data-stylizer-title="开始演示"]{    display: none;}
+/* .menu-item[data-stylizer-title="移动至新窗口"]{    display: none;} */
+.menu-item[data-stylizer-title="格式化文件"]{    display: none;}
+.menu-item[data-stylizer-title="格式化文件夹"]{    display: none;}
+/* .menu-item[data-stylizer-title="在标签页中显示反向列表"]{    display: none;} */
+/* .menu-item[data-stylizer-title="导出为 PDF"]{    display: none;} */
+/* .menu-item[data-stylizer-title="复制 Obsidian URI"]{    display: none;} */
+
+/* 插件 Hover Editor生成的选项 */
+/* .menu-item[data-stylizer-title="Open in Hover Editor"]{ display: none;}
+.menu-item[data-stylizer-title="Convert to Hover Editor"]{display: none;} */
+
+
+
+    /* 文件列表的文件右键菜单 */
+.menu-item[data-stylizer-title="在新标签组中打开"]{    display: none;} 
+.menu-item[data-stylizer-title="Process all images in Note"]{    display: none;} 
+.menu-item[data-stylizer-title="Create new note from template"]{    display: none;} 
+.menu-item[data-stylizer-title="Process all images in Folder"]{    display: none;} 
+/* 编辑区右键菜单 */
+/* .menu-item[data-stylizer-title="新增链接"]{   display: none;} 
+.menu-item[data-stylizer-title="新增外部链接"]{   display: none;} 
+.menu-item[data-stylizer-title="剪切"]{   display: none;} 
+.menu-item[data-stylizer-title="复制"]{   display: none;} 
+.menu-item[data-stylizer-title="粘贴"]{   display: none;} 
+.menu-item[data-stylizer-title="全选"]{   display: none;}  */
+
+
+
+
