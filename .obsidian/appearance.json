@@ -2,7 +2,7 @@
   "accentColor": "",
   "cssTheme": "Border",
   "theme": "obsidian",
-  "baseFontSize": 19,
+  "baseFontSize": 20,
   "enabledCssSnippets": [
     "menu_hide",
     "2025-02-25--file_list_theme"

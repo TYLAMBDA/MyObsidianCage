@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "a0fe83308d433f59",
+        "id": "ee1e3f78a289f450",
         "type": "tabs",
         "children": [
           {
-            "id": "3dc1759e995d250c",
+            "id": "1dd6de26c62097bb",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Prompts/公司查询.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "公司查询"
             }
           }
         ],
@@ -128,12 +132,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Untitled.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of Untitled"
             }
           },
           {
@@ -186,11 +191,13 @@
               "title": "All properties"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 300.5
+    "width": 300.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -203,9 +210,19 @@
       "hide-folders:Show hidden folders": false
     }
   },
-  "active": "3dc1759e995d250c",
+  "active": "1dd6de26c62097bb",
   "lastOpenFiles": [
-    "Untitled.md",
+    "Prompts/五笔.md",
+    "Prompts/公司查询.md",
+    "Prompts/AI歌曲-碎片之夏.md",
+    "Untitled 1.md",
+    "Palimpsest/从第三者看待AI.md",
+    "Palimpsest/Untitled.md",
+    "Palimpsest/有待重新论述的概念.md",
+    "Palimpsest/考学并不适合完善思想.md",
+    "Palimpsest/个体与集体之间，自我更重要.md",
+    "五笔输入法练习.md",
+    "Prompts",
     "Journal/2026-02-12.md",
     "Palimpsest",
     "Journal",
@@ -231,17 +248,8 @@
     "TV series",
     "Videoview/AI时代编程基础",
     "Journal/从安卓苹果论看去.md",
-    "MaskToDo/三专生存指南.md",
-    "Journal/短记：查古文有感.md",
-    "MaskToDo/自由生长：身体重塑导航手册.md",
-    "MaskToDo/“15周”计划.md",
-    "TodoList/TODO.md",
-    "Videoview/重构被异化的学习/Untitled.md",
     "Videoview/重构被异化的学习/学习策略",
     "Videoview/重构被异化的学习/记忆学习",
-    "Videoview/重构被异化的学习/语言世界",
-    "未命名.md",
-    "纳瓦尔的个人原则.md",
     "图片附件/实践心得-2025-08-15-wc7yv4.jpg",
     "extras_额外附件/02_excalidraw/Downloaded/Set Dimensions.svg",
     "sources_参考内容/01_库配置信息/了解白板.canvas",
